@@ -265,9 +265,33 @@ const SHOW_UNIVERSES = {
             accent: '#d4823c', accentInk: '#e39a58', onAccent: '#160f0a',
             line: 'rgba(212,130,60,0.20)', glow: 'rgba(212,130,60,0.30)'
         },
+        cast: ['Angelo Jossec', 'Manon Rivier', 'Adrien Vada'],
+        castNote: 'Création lumières : Adrián Noguera · Recréation 2026 (création 2012), avec le soutien de l’Espace Culturel Philippe Torreton de Saint-Pierre-lès-Elbeuf.',
         genre: 'Comédie',
+        // La bougie et les tréteaux : la flamme ambrée avant le plateau.
+        lumiere: 'torche',
         synopsis: ['Quand la censure académique leur impose Le Mariage forcé à la place du Malade imaginaire, des comédiens font déraper la lecture jusqu’à transformer la classe en un chantier théâtral et musical jubilatoire.'],
-        sequence: []
+        sequence: [
+            {
+                chapter: '1h',
+                chapterTitle: 'Forme hybride — création 2012, recréation 2026'
+            },
+            {
+                p: [1], cadre: { 1: '50% 30%' },
+                c: ['Sganarelle, dans Le Mariage forcé (1664) — une pièce courte contenant toute la virtuosité de Molière.']
+            },
+            {
+                q: ['« Il s’agit moins d’un spectacle que d’un prétexte', 'pour discuter Molière, sa langue', 'et le théâtre du XVIIᵉ siècle. »'],
+                by: 'Compagnie Crescite'
+            },
+            {
+                p: [2], cadre: { 2: '50% 45%' },
+                c: ['La brièveté de la pièce laisse la place à de nombreux lazzi — ces arrêts de jeu et parenthèses sur Molière, sa vie, son œuvre et son époque.']
+            },
+            {
+                text: 'Une forme hybride où la pièce choisie vaut tout autant que la découverte de l’homme qu’était Molière, du théâtre de son époque et de ses conditions de travail — sans cesse interrompue par de brèves recontextualisations historiques et sociales pour donner les clefs d’une langue vieille de plusieurs siècles.'
+            },
+        ]
     },
 
     'À la barre, peine perdue ?': {
