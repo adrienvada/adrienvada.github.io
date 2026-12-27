@@ -81,7 +81,7 @@ BEGIN:VEVENT
 UID:20261201T1900-704c391adc@adrienvada.fr
 DTSTAMP:20261104T211900Z
 DTSTART;TZID=Europe/Paris:20261201T190000
-DTEND;TZID=Europe/Paris:20261201T210000
+DTEND;TZID=Europe/Paris:20261201T200000
 SUMMARY:L’Imaginaire forcé (d’après Le Mariage forcé\, de Molière)
 LOCATION:Espace Culturel Philippe Torreton\, Saint-Pierre-lès-Elbeuf (76)
 URL:https://www.vostickets.net/billet/FR/representation-ST_PIERRE_LES_ELBEU
