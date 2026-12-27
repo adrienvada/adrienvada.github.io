@@ -36,7 +36,7 @@ const SHOW_DATA = {
   // -------------------------------------------------------------
   upcoming: [
     // ⇊ GÉNÉRÉ — build/exporter-dates.js recopie ici la table Supabase. Ne pas éditer à la main. ⇊
-    // Dernier export : 4 novembre 2026 à 21:19 — 30 soirée(s), 16 entrée(s).
+    // Dernier export : 27 décembre 2026 à 15:52 — 33 soirée(s), 17 entrée(s).
     // ── 22 - 23 oct. 2026 : À la barre, peine perdue ? (Rouen) [Série] ──
     {
       type: "series",
@@ -277,17 +277,29 @@ const SHOW_DATA = {
       icsDate: "2027-03-12"
     },
 
-    // ── 8 avr. 2027 : L’imaginaire forcé (Déville-lès-Rouen) [Date unique] ──
+    // ── 8 avr. 2027 : L’imaginaire forcé (Déville-lès-Rouen) [Série] ──
     {
-      type: "single",
+      type: "series",
+      id: "panel-l-imaginaire-force-deville-les-rouen-2027-04-08",
       dateLabel: "8 avr. 2027",
-      fullDate: "8 avril 2027",
       title: "L’imaginaire forcé",
       location: "Collège Sainte-Marie, Déville-lès-Rouen (76)", city: "Déville-lès-Rouen",
-      time: "",
-      bookingUrl: "",
-      isSchool: true,
-      icsDate: "2027-04-08"
+      shows: [
+        {
+          dateLabel: "8 avr. 2027",
+          time: "11h00",
+          bookingUrl: "",
+          isSchool: true,
+          icsDate: "2027-04-08"
+        },
+        {
+          dateLabel: "8 avr. 2027",
+          time: "14h00",
+          bookingUrl: "",
+          isSchool: true,
+          icsDate: "2027-04-08"
+        }
+      ]
     },
 
     // ── 12 avr. 2027 : L’imaginaire forcé (Darnétal) [Date unique] ──
@@ -297,7 +309,7 @@ const SHOW_DATA = {
       fullDate: "12 avril 2027",
       title: "L’imaginaire forcé",
       location: "Collège, Darnétal (76)", city: "Darnétal",
-      time: "matin",
+      time: "10h00",
       bookingUrl: "",
       isSchool: true,
       icsDate: "2027-04-12"
@@ -313,17 +325,42 @@ const SHOW_DATA = {
       shows: [
         {
           dateLabel: "15 avr. 2027",
-          time: "matin",
+          time: "10h30",
           bookingUrl: "",
           isSchool: true,
           icsDate: "2027-04-15"
         },
         {
           dateLabel: "15 avr. 2027",
-          time: "après-midi",
+          time: "13h30",
           bookingUrl: "",
           isSchool: true,
           icsDate: "2027-04-15"
+        }
+      ]
+    },
+
+    // ── 13 mai 2027 : L’imaginaire forcé (Duclair) [Série] ──
+    {
+      type: "series",
+      id: "panel-l-imaginaire-force-duclair-2027-05-13",
+      dateLabel: "13 mai 2027",
+      title: "L’imaginaire forcé",
+      location: "Collège Flaubert, Duclair (76)", city: "Duclair",
+      shows: [
+        {
+          dateLabel: "13 mai 2027",
+          time: "10h30",
+          bookingUrl: "",
+          isSchool: true,
+          icsDate: "2027-05-13"
+        },
+        {
+          dateLabel: "13 mai 2027",
+          time: "13h30",
+          bookingUrl: "",
+          isSchool: true,
+          icsDate: "2027-05-13"
         }
       ]
     },
